@@ -1,0 +1,24 @@
+/**
+* File: PAssign0.java
+* Class: CSCI 1302
+* Author: Patricia Velasquez
+* Created on: Nov 29, 2026
+* Last Modified: Nov 29, 2026
+* Description: Question 2 will ask the student to create a method with one base. 
+* It will take in a string if its outside of that base range and return the string in reverse. 
+* The last character of the string will be place at the end of this new substring. 
+*GitHub: https://github.com/PatVel93/Lab12_Recursion.git
+*/
+public class Lab12Prob02 {
+
+	public static void main(String[] args) {
+		System.out.println(reverseString("patti"));
+		System.out.println(reverseString("p")); 
+	}
+	public static String reverseString(String m) {
+		if (m.length()==1) {
+			return m;
+		}
+		return m.charAt(m.length()-1)+ reverseString(m.substring(0,m.length()-1)); 
+	}
+}
