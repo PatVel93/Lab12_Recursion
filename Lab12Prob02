@@ -1,29 +1,24 @@
 /**
-* File: Lab12Prob01.java
+* File: Lab02.java
 * Class: CSCI 1302
 * Author: Patricia Velasquez
 * Created on: Nov 29, 2026
 * Last Modified: Nov 29, 2026
-* Description: Question 1 will give the student a recursion relation that they would need to solve
-GitHub: https://github.com/PatVel93/Lab12_Recursion.git
+* Description: Question 2 will ask the student to create a method with one base. 
+* It will take in a string if its outside of that base range and return the string in reverse. 
+* The last character of the string will be place at the end of this new substring. 
+*GitHub: https://github.com/PatVel93/Lab12_Recursion.git
 */
-public class Lab12Prob01 {
-	public static void main(String[]args) {
-		for (int i=0; i<7; i++) {
-			System.out.print(recursiveAbstract(i)+" ");
-		}
-		System.out.println();
+public class Lab12Prob02 {
+
+	public static void main(String[] args) {
+		System.out.println(reverseString("patti"));
+		System.out.println(reverseString("p")); 
 	}
-	public static int recursiveAbstract(int n){
-		if (n==0) {
-			return 1;
+	public static String reverseString(String m) {
+		if (m.length()==1) {
+			return m;
 		}
-		else if (n==1) {
-			return 3;
-		}
-		else if(n==2) {
-			return 4;
-		} 
-		return recursiveAbstract(n-3)*((recursiveAbstract(n-2)-recursiveAbstract(n-1)));
+		return m.charAt(m.length()-1)+ reverseString(m.substring(0,m.length()-1)); 
 	}
 }
