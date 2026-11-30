@@ -1,0 +1,26 @@
+* Author: Patricia Velasquez
+* Created on: Nov 29, 2026
+* Last Modified: Nov 29, 2026
+* Description: Question 1 will give the student a recursion relation that they would need to solve
+GitHub: https://github.com/PatVel93/Lab12_Recursion.git
+*/
+public class Lab12Prob01 {
+	public static void main(String[]args) {
+		for (int i=0; i<7; i++) {
+			System.out.print(recursiveAbstract(i)+" ");
+		}
+		System.out.println();
+	}
+	public static int recursiveAbstract(int n){
+		if (n==0) {
+			return 1;
+		}
+		else if (n==1) {
+			return 3;
+		}
+		else if(n==2) {
+			return 4;
+		} 
+		return recursiveAbstract(n-3)*((recursiveAbstract(n-2)-recursiveAbstract(n-1)));
+	}
+}
